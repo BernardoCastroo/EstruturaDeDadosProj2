@@ -262,7 +262,7 @@ void excluirEquipamento(Arv* arvore, NoHash* TabHash[])
     if (HashVazia(TabHash)==1)
     {
        system("cls");
-        printf("\n\tERRO! Não ha códigos cadastados!");
+        printf("\n\tERRO! Não há códigos cadastados!");
         printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
         getchar();
     }
@@ -436,7 +436,7 @@ void adicionarIncidente(Arv* arvore, NoHash* TabHash[])
     if (HashVazia(TabHash)==1)
     {
        system("cls");
-        printf("\n\tERRO! Não ha códigos cadastados!");
+        printf("\n\tERRO! Não há códigos cadastados!");
         printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
         getchar();
     }
@@ -519,8 +519,8 @@ void adicionarIncidente(Arv* arvore, NoHash* TabHash[])
                 inserirInciNaLista(equip,novo.N_U_Id);
 
                 printf("\n\tIncidente cadastrado com sucesso!\n");
-
                 printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
+                getchar();
             }
         }
     }
@@ -569,7 +569,7 @@ void consultarEquipamento(NoArv* raiz, NoHash* TabHash[])
     if(HashVazia(TabHash)==1)
     {
         system("cls");
-        printf("\n\tERRO! Não ha códigos cadastados!");
+        printf("\n\tERRO! Não há códigos cadastados!");
         printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
         getchar();
     }
@@ -694,7 +694,7 @@ void excluirIncidente(Arv* arvore, NoHash* TabHash[])
     if(HashVazia(TabHash)== 1)
     {
         system("cls");
-        printf("\n\tERRO! Não ha códigos cadastados!");
+        printf("\n\tERRO! Não há códigos cadastados!");
         printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
         getchar();
     }
@@ -744,7 +744,7 @@ void excluirIncidente(Arv* arvore, NoHash* TabHash[])
                     if(novo.N_U_Id<10 || novo.N_U_Id>99)
                     {
                         system("cls");
-                        printf("\n\tERRO!!! O ID do Incidente de ter 2 dígitos!");
+                        printf("\n\tERRO!!! O ID do Incidente deve ter 2 dígitos!");
                         printf("\n\t\t---APERTE ENTER PARA CONTINUAR---\n");
                         getchar();
                     }

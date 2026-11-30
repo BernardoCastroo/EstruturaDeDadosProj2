@@ -18,7 +18,7 @@ void menu(Arv* Arvore, NoHash* TabelaHash[])
         printf("\t [6] Excluir um Equipamento                       \n");
         printf("\t [7] Encerrar Programa                            \n");
         printf("\t--------------------------------------------------\n");
-        printf("\tDigite a opcão desejada: ");
+        printf("\tDigite a opção desejada: ");
 
         scanf("%d", &opc);
         limpar_buffer();
